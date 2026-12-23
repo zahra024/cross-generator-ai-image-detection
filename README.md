@@ -15,5 +15,4 @@ Report results in a table.
 Data
 Datasets are not included in this repository. Download links and licence terms will be added when the dataset is chosen.
 
-Author
-Zahra, master's researcher in computer science, JNTUH, Hyderabad.
+
